@@ -1,4 +1,4 @@
-Deploy is a two-step process.
+Deploy is a two-step process.  The build step is kept separate from the remote deployment so that the production server doesn't need to have any Go tools installed, or any other development-level dependencies.
 
 Step 1
 ---
