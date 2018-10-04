@@ -1,3 +1,3 @@
 Docs so far:
 
-- [Deploying SCI]
+- [[Deploying SCI]]
